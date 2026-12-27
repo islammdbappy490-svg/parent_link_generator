@@ -1,0 +1,12 @@
+{
+  "name": "parent-link-generator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "vercel dev" },
+  "dependencies": {
+    "firebase": "^11.0.2",
+    "firebase-admin": "^13.0.2"
+  },
+  "devDependencies": { "vercel": "^39.2.0" }
+}
